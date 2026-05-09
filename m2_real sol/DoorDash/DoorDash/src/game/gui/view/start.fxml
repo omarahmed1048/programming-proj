@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.effect.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.text.*?>
+<?import javafx.scene.control.*?>
+<?import java.lang.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.layout.AnchorPane?>
+
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="528.0" prefWidth="836.0" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <RadioButton layoutX="108.0" layoutY="399.0" mnemonicParsing="false" text="SCARER" />
+      <RadioButton layoutX="696.0" layoutY="399.0" mnemonicParsing="false" text="LAUGHER" />
+      <Label alignment="TOP_CENTER" layoutX="350.0" layoutY="47.0" text="DOORDASH">
+         <font>
+            <Font size="27.0" />
+         </font>
+      </Label>
+      <Button layoutX="385.0" layoutY="474.0" mnemonicParsing="false" text="Start Game" />
+      <Label layoutX="23.0" layoutY="155.0" text="•INSTRUCTIONS">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Label>
+      <Label layoutX="23.0" layoutY="165.0" prefHeight="135.0" prefWidth="813.0" text="Two monsters race across 100 cells. Reach cell 99 with ≥ 1000 ⚡ to win.&#10; • Each turn: optionally activate your power-up (costs 500 ⚡), then roll the dice to move.&#10; • Door Cells: grant energy to your team; subtract from opponents. Activate only once. &#10;• Card Cells: draw a card with a special effect (Swap, Shield, Start Over, Freeze, etc.)&#10;. • Conveyor Belts: transport you forward. Contamination Socks: slip you back (-100 ⚡).&#10; • Monster Cells: landing on an ally triggers your power-up; landing on an enemy equalises energy. • Frozen monsters skip their next turn automatically." />
+   </children>
+</AnchorPane>
